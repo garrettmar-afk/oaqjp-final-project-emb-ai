@@ -1,0 +1,1 @@
+{'anger': 0.021828897, 'disgust': 0.0068748216, 'fear': 0.019407095, 'joy': 0.90423393, 'sadness': 0.07721387, 'dominant_emotion': 'joy'}
